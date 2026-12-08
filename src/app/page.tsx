@@ -70,7 +70,7 @@ export default function HomePage() {
                 GitHub
               </a>
               <a
-                href="https://www.youtube.com/@MojibMohammad-q3u1c"
+                href="https://www.youtube.com/@smoothstack"
                 target="_blank"
                 rel="noreferrer"
                 className="py-1 transition hover:text-zinc-950 dark:hover:text-white"

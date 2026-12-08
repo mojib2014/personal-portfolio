@@ -16,7 +16,7 @@ const SOCIAL_LINKS = [
   { href: 'https://github.com/mojib2014', label: 'GitHub' },
   { href: 'https://www.linkedin.com/in/mojib-mohammad', label: 'LinkedIn' },
   { href: SUBSTACK_PUBLICATION_URL, label: 'Substack' },
-  { href: 'https://www.youtube.com/@MojibMohammad-q3u1c', label: 'YouTube' }
+  { href: 'https://www.youtube.com/@smoothstack', label: 'YouTube' }
 ];
 
 const SPY_SECTIONS = ['experience', 'case-studies', 'newsletter', 'resume-matcher'];
